@@ -1,0 +1,11 @@
+﻿.gradle
+build
+!build/libs/*.jar
+.idea
+*.iml
+gradlew
+gradlew.bat
+gradle
+Dockerfile
+.git
+.gitignore
