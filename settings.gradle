@@ -1,0 +1,5 @@
+plugins {
+    // Downgrading to 0.7.0 can resolve the IBM_SEMERU error if you cannot upgrade Gradle immediately
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.7.0'
+}
+rootProject.name = 'BatBuddyBackend'
