@@ -12,7 +12,7 @@ public class AppRow {
     private String appName;
     private String timestamp;
     private Integer appCategory;
-    private Integer appDischarge;
+    private Long appDischarge;
     private Integer backgroundProcessCount;
     private String syncBatchId;
     private String senderId;
@@ -35,8 +35,8 @@ public class AppRow {
     public void setTimestamp(String timestamp) { this.timestamp = timestamp; }
     public Integer getAppCategory() { return appCategory; }
     public void setAppCategory(Integer appCategory) { this.appCategory = appCategory; }
-    public Integer getAppDischarge() { return appDischarge; }
-    public void setAppDischarge(Integer appDischarge) { this.appDischarge = appDischarge; }
+    public Long getAppDischarge() { return appDischarge; }
+    public void setAppDischarge(Long appDischarge) { this.appDischarge = appDischarge; }
     public Integer getBackgroundProcessCount() { return backgroundProcessCount; }
     public void setBackgroundProcessCount(Integer backgroundProcessCount) { this.backgroundProcessCount = backgroundProcessCount; }
     public String getSyncBatchId() { return syncBatchId; }

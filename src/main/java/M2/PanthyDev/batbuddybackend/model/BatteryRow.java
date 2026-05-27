@@ -10,11 +10,11 @@ public class BatteryRow {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private Integer currentMAh;
+    private Long currentMAh;
     private Integer powerSavingOn;
     private String timestamp;
-    private Integer maxCapacityMAh;
-    private Integer estimatedBatTimeLeft;
+    private Long maxCapacityMAh;
+    private Long estimatedBatTimeLeft;
     private Integer percentLeft;
     private String syncBatchId;
     private String senderId;
@@ -31,16 +31,16 @@ public class BatteryRow {
     // Getters and Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
-    public Integer getCurrentMAh() { return currentMAh; }
-    public void setCurrentMAh(Integer currentMAh) { this.currentMAh = currentMAh; }
+    public Long getCurrentMAh() { return currentMAh; }
+    public void setCurrentMAh(Long currentMAh) { this.currentMAh = currentMAh; }
     public Integer getPowerSavingOn() { return powerSavingOn; }
     public void setPowerSavingOn(Integer powerSavingOn) { this.powerSavingOn = powerSavingOn; }
     public String getTimestamp() { return timestamp; }
     public void setTimestamp(String timestamp) { this.timestamp = timestamp; }
-    public Integer getMaxCapacityMAh() { return maxCapacityMAh; }
-    public void setMaxCapacityMAh(Integer maxCapacityMAh) { this.maxCapacityMAh = maxCapacityMAh; }
-    public Integer getEstimatedBatTimeLeft() { return estimatedBatTimeLeft; }
-    public void setEstimatedBatTimeLeft(Integer estimatedBatTimeLeft) { this.estimatedBatTimeLeft = estimatedBatTimeLeft; }
+    public Long getMaxCapacityMAh() { return maxCapacityMAh; }
+    public void setMaxCapacityMAh(Long maxCapacityMAh) { this.maxCapacityMAh = maxCapacityMAh; }
+    public Long getEstimatedBatTimeLeft() { return estimatedBatTimeLeft; }
+    public void setEstimatedBatTimeLeft(Long estimatedBatTimeLeft) { this.estimatedBatTimeLeft = estimatedBatTimeLeft; }
     public Integer getPercentLeft() { return percentLeft; }
     public void setPercentLeft(Integer percentLeft) { this.percentLeft = percentLeft; }
     public String getSyncBatchId() { return syncBatchId; }
